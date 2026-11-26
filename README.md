@@ -1,4 +1,4 @@
-<h1 align="center" style="color: #6366f1">Modal Window</h1>
+<h1 align="center">Modal Window</h1>
 
 <p align="center">
   <a href="https://oussxma.github.io/Modal-Window/">
